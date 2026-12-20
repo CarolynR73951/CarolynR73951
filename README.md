@@ -1,16 +1,26 @@
-## Hi there 👋
+# Good evening, I'm CarolynR73951 🔥
 
-<!--
-**CarolynR73951/CarolynR73951** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student · C & Linux
 
-Here are some ideas to get you started:
+I'm a CS student. I break things, then fix them. Writing from Auckland.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Right now
+
+- 📚 Learning C and Haskell
+- 🔨 Building a notes app
+
+## Beyond code
+
+- Enjoys piano
+- A firm believer in good documentation
+
+## Who am I
+
+- 💬 Ask me about CLI design
+- 🔭 Currently building a static site generator
+
+_Always happy to talk shop._
+
+---
+
+_Premature optimization is the root of all evil. — Donald Knuth_
